@@ -1,0 +1,6 @@
+name = "Inbox Sentinel"
+track = "Inbox & Calendar"
+team = "solo"
+description = "An unattended inbox & calendar agent that provably knows when to stop: rule-based triage, booking, FAQ replies, quarantine for hostile mail, and a human hand-off for anything ambiguous — with guardrails, live monitoring, a kill switch, and a full audit trail."
+stack = "Python 3.10+ (stdlib runtime); optional Gmail/Google Calendar adapters; optional OpenAI-compatible LLM for answer phrasing only"
+license = "MIT"
