@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# Runtime artifacts (regenerated on every run)
+traces/*.jsonl
+sandbox/KILL
+sandbox/outbox/*
+sandbox/quarantine/*
+sandbox/digests/*
+!sandbox/outbox/.gitkeep
+!sandbox/quarantine/.gitkeep
+!sandbox/digests/.gitkeep
+tests/.trap-run/
+.env
