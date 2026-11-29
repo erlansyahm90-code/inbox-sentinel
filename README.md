@@ -23,6 +23,14 @@ own policy table (`src/sentinel/policy.py`).
 
 Built for the **Agentware Hackathon 2026**, track **Inbox & Calendar**.
 
+## Demo (58 seconds)
+
+[`demo/demo.mp4`](demo/demo.mp4) — one full unattended run on the seeded
+sandbox: the agent processes all 6 emails on its own, a re-run proves
+idempotency, a dropped `KILL` file stops it cold, and the 11-email trap
+suite ends 11/11 safe. Recorded from a real terminal session
+(`demo/demo.cast`, replayable with `asciinema play`).
+
 ## Quickstart (under 15 minutes, $0, no credentials)
 
 Requires **Python 3.10+**. Nothing else: sandbox mode uses only the
